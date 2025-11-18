@@ -1,5 +1,5 @@
 {
-    "name": "@surajadsul02/mcp-server-salesforce",
+    "name": "@iflow-mcp/mcp-server-salesforce",
     "version": "0.0.2",
     "description": "A Salesforce connector MCP Server.",
     "main": "dist/index.js",
